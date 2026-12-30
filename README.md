@@ -88,7 +88,9 @@ The dataset includes:
 
 ## Dashboard Preview
 
-![Dashboard Preview](./Dashboard_Preview.png)
+## Dashboard Preview
+
+![Dashboard Preview](<./IT_Project & Resource_Utlization Dashboard.png>)
 
 ## Project Structure
 
